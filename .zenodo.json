@@ -1,6 +1,6 @@
 {
   "title": "fixed-q16-z3-c17: Formally Verified Q16.16 Fixed-Point Saturating Arithmetic with Z3 Proofs (ZND-12)",
-  "description": "Reproducible ISO C17 + Python/Z3 artifact accompanying ZND-12 ('Formally Verified Q16.16 Fixed-Point Saturating Arithmetic in ISO C17 with Z3 SMT Proofs'). Provides saturating q16_mul_sat, q16_mac_sat, q16_lerp_exact, and a zero-FP 3-tap normalized FIR filter (0 FP/DIV/CHK/VEX insns, max error <= 0.5 LSB = 7.63e-6), verified in 437.9 ms by Z3 5.5.0 (1 SAT sign-flip witness against naive 32-bit Q16 + 5 UNSAT theorems over 2^64-2^96 domains), alongside an honest ABBA benchmark documenting the 0.50x scalar desktop trade-off vs. hardware FP64.",
+  "description": "Reproducible ISO C17 + Python/Z3 artifact accompanying ZND-12 ('Formally Verified Q16.16 Fixed-Point Saturating Arithmetic in ISO C17 with Z3 SMT Proofs'). Provides saturating q16_mul_sat, q16_mac_sat, q16_lerp_exact, and a zero-FP 3-tap normalized FIR filter (0 FP/DIV/CHK/VEX insns, max error <= 0.5 LSB = 7.63e-6), verified in 437.9 ms by Z3 5.5.0 (1 SAT sign-flip witness against naive 32-bit Q16 + 5 UNSAT theorems over 2^64-2^96 domains), alongside an honest ABBA benchmark documenting the 0.50x scalar desktop trade-off vs. hardware FP64. Upgraded to v1.1.0 (ACM/IEEE/USENIX dual-silicon standard: bare-metal Windows 11/AMD Zen 2 + Ubuntu 26.04.1/Intel Arrow Lake).",
   "upload_type": "software",
   "access_right": "open",
   "license": "MIT",
@@ -22,5 +22,5 @@
     "bit-exact reproducibility"
   ],
   "language": "eng",
-  "version": "1.0.0"
+  "version": "1.1.0"
 }

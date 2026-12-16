@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this artifact or methodology, please cite it as below."
 title: "fixed-q16-z3-c17: Formally Verified Q16.16 Fixed-Point Saturating Arithmetic with Z3 Proofs (ZND-12)"
-version: "1.0.0"
+version: "1.1.0"
 date-released: "2026-12-16"
 license: MIT
 repository-code: "https://github.com/merun-labs/fixed-q16-z3-c17"

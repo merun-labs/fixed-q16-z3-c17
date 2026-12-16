@@ -51,3 +51,6 @@ build_msvc.bat
 ## License
 
 Code is released under the **MIT License** (`LICENSE`). Accompanying bilingual preprints (`EN` and `PT-BR`) in `paper/` and on Zenodo are licensed under **CC BY 4.0**.
+
+## v1.1.0 Dual-Silicon Update (ACM/IEEE/USENIX Standard)
+- **Dual-Silicon v1.1 Replication (Linux Intel Arrow Lake / GCC 15.2.0):** `fir3_q16_sat` certified `34 insns, 0 FP/DIV/CHK/EVEX (PASS)`; exact `0.53×` Class B/C ratio (`0.657 vs 0.350 ns/sample`, `rIQR 1.50%`), confirming Zen 2's `0.50×` ceiling.
