@@ -1,3 +1,9 @@
+#ifndef _GNU_SOURCE
+#define _GNU_SOURCE
+#endif
+#ifndef _POSIX_C_SOURCE
+#define _POSIX_C_SOURCE 200809L
+#endif
 /*
  * fixed-q16-z3-c17 — Reference Artifact for ZND-12
  * Formally Verified Q16.16 Fixed-Point Saturating Arithmetic (Zero-FP, Zero-DIV) with Z3 SMT

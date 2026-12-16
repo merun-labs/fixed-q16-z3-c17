@@ -21,5 +21,6 @@
     "zero-FP",
     "bit-exact reproducibility"
   ],
-  "language": "eng"
+  "language": "eng",
+  "version": "1.0.0"
 }
