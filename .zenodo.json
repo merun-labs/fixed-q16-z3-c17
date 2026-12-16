@@ -1,0 +1,25 @@
+{
+  "title": "fixed-q16-z3-c17: Formally Verified Q16.16 Fixed-Point Saturating Arithmetic with Z3 Proofs (ZND-12)",
+  "description": "Reproducible ISO C17 + Python/Z3 artifact accompanying ZND-12 ('Formally Verified Q16.16 Fixed-Point Saturating Arithmetic in ISO C17 with Z3 SMT Proofs'). Provides saturating q16_mul_sat, q16_mac_sat, q16_lerp_exact, and a zero-FP 3-tap normalized FIR filter (0 FP/DIV/CHK/VEX insns, max error <= 0.5 LSB = 7.63e-6), verified in 437.9 ms by Z3 5.5.0 (1 SAT sign-flip witness against naive 32-bit Q16 + 5 UNSAT theorems over 2^64-2^96 domains), alongside an honest ABBA benchmark documenting the 0.50x scalar desktop trade-off vs. hardware FP64.",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Morbeck, R.",
+      "affiliation": "Merun Labs, Brasília, DF, Brazil",
+      "orcid": "0009-0009-8291-4263"
+    }
+  ],
+  "keywords": [
+    "fixed-point arithmetic",
+    "Q16.16",
+    "saturating arithmetic",
+    "formal verification",
+    "Z3 SMT",
+    "ISO C17",
+    "zero-FP",
+    "bit-exact reproducibility"
+  ],
+  "language": "eng"
+}

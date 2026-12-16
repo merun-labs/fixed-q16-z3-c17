@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this artifact or methodology, please cite it as below."
+title: "fixed-q16-z3-c17: Formally Verified Q16.16 Fixed-Point Saturating Arithmetic with Z3 Proofs (ZND-12)"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/merun-labs/fixed-q16-z3-c17"
+authors:
+  - family-names: "Morbeck"
+    given-names: "R."
+    affiliation: "Merun Labs, Brasília, DF, Brazil"
+    orcid: "https://orcid.org/0009-0009-8291-4263"
+keywords:
+  - fixed-point arithmetic
+  - Q16.16
+  - saturating arithmetic
+  - formal verification
+  - Z3 SMT
+  - ISO C17
+  - zero-FP
+  - bit-exact reproducibility

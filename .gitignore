@@ -1,0 +1,10 @@
+﻿*.obj
+*.o
+*.exe
+*.out
+*.asm
+*.pdb
+*.ilk
+__pycache__/
+*.pyc
+build/
