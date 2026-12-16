@@ -1,6 +1,7 @@
 # fixed-q16-z3-c17
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25305938.svg)](https://doi.org/10.5281/zenodo.25305938)
 [![Standard: ISO C17](https://img.shields.io/badge/Standard-ISO%20C17-00599C.svg)]()
 [![Proofs: Z3 SMT](https://img.shields.io/badge/Proofs-Z3%20SMT-2E7D32.svg)]()
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8291--4263-A6CE39.svg)](https://orcid.org/0009-0009-8291-4263)
