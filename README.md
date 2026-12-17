@@ -1,7 +1,7 @@
 # fixed-q16-z3-c17
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25305938.svg)](https://doi.org/10.5281/zenodo.25305938)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25305937.svg)](https://doi.org/10.5281/zenodo.25305937)
 [![Standard: ISO C17](https://img.shields.io/badge/Standard-ISO%20C17-00599C.svg)]()
 [![Proofs: Z3 SMT](https://img.shields.io/badge/Proofs-Z3%20SMT-2E7D32.svg)]()
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8291--4263-A6CE39.svg)](https://orcid.org/0009-0009-8291-4263)
@@ -30,7 +30,7 @@ make test
 build_msvc.bat
 ```
 
-## Reference Results (`Z3 5.5.0` + `MSVC 18 x64 /O2`, `r = 15` ABBA)
+## Reference Results (`Z3 5.5.0` + `MSVC 19.50 x64 /O2`, `r = 15` ABBA)
 
 | Check / Kernel | Domain / Metric | Result | Time / Latency |
 | :--- | :--- | :---: | :---: |
@@ -52,5 +52,5 @@ build_msvc.bat
 
 Code is released under the **MIT License** (`LICENSE`). Accompanying bilingual preprints (`EN` and `PT-BR`) in `paper/` and on Zenodo are licensed under **CC BY 4.0**.
 
-## v1.1.0 Dual-Silicon Update (ACM/IEEE/USENIX Standard)
+## v1.2.0 Dual-Silicon Update (ACM/IEEE/USENIX Standard)
 - **Dual-Silicon v1.1 Replication (Linux Intel Arrow Lake / GCC 15.2.0):** `fir3_q16_sat` certified `34 insns, 0 FP/DIV/CHK/EVEX (PASS)`; exact `0.53×` Class B/C ratio (`0.657 vs 0.350 ns/sample`, `rIQR 1.50%`), confirming Zen 2's `0.50×` ceiling.
