@@ -102,7 +102,28 @@ def main():
     res3 = s3.check()
     dt3 = (time.perf_counter() - t0) * 1000
     assert res3 == unsat
-    print(f"[3] Theorem 3 (q16_lerp_exact monotonicity, bounds & endpoints over 2^64 x 65537): {res3} ({dt3:.1f} ms)")
+    print(f"[3a] Theorem 3a (q16_lerp_exact bounds, endpoints & no-overflow over 2^64 x 65537): {res3} ({dt3:.1f} ms)")
+
+    # [3b] Theorem 3b (UNSAT, Int): Strict monotonicity in t (t1 <= t2 => lerp(t1) <= lerp(t2) for a <= b; reversed for a >= b)
+    t0 = time.perf_counter()
+    t1, t2 = Int("t1"), Int("t2")
+    q1, q2 = Int("q1"), Int("q2")
+    s3b = Solver()
+    s3b.add(ai >= INT32_MIN, ai <= INT32_MAX, bi >= INT32_MIN, bi <= INT32_MAX)
+    s3b.add(t1 >= 0, t1 <= t2, t2 <= 65536)
+    n1 = (bi - ai) * t1 + 32768
+    n2 = (bi - ai) * t2 + 32768
+    s3b.add(q1 * 65536 <= n1, n1 < (q1 + 1) * 65536)
+    s3b.add(q2 * 65536 <= n2, n2 < (q2 + 1) * 65536)
+    v1, v2 = ai + q1, ai + q2
+    s3b.add(Or(
+        And(ai <= bi, v1 > v2),
+        And(ai >= bi, v1 < v2),
+    ))
+    res3b = s3b.check()
+    dt3b = (time.perf_counter() - t0) * 1000
+    assert res3b == unsat
+    print(f"[3b] Theorem 3b (q16_lerp_exact monotonicity for all t1<=t2 over 2^64 x 65537^2): {res3b} ({dt3b:.1f} ms)")
 
     # [4] Theorem 4 (UNSAT, QF_BV 64-bit): 3-tap normalized FIR [0.25, 0.50, 0.25] NEVER overflows int32
     t0 = time.perf_counter()
@@ -118,7 +139,7 @@ def main():
     assert res4 == unsat
     print(f"[4] Theorem 4 (3-tap normalized FIR [0.25,0.5,0.25] overflow-free over 2^96): {res4} ({dt4:.1f} ms)")
 
-    print("ALL_Z3_PROOFS_VERIFIED: 1/1 SAT counterexample + 5/5 UNSAT theorems")
+    print("ALL_Z3_PROOFS_VERIFIED: 1/1 SAT counterexample + 6/6 UNSAT theorems")
 
 if __name__ == "__main__":
     main()

@@ -1,0 +1,12 @@
+=== ISA GATE v1.2 AUDIT: q16_gcc.asm ===
+Function                       |  Ins | Bytes | FP | FMA | DIV | CHK | ABI | EVEX | Gate
+cmp_dbl                        |   13 |    41 |  4 |   0 |   0 |   0 |   0 |    0 | BLOCK
+fir3_q16_sat                   |   34 |   144 |  0 |   0 |   0 |   0 |   0 |    0 | PASS
+fir3_fp64_ref                  |   26 |   132 | 13 |   0 |   0 |   0 |   1 |    0 | BLOCK
+main                           |  429 |  2202 | 126 |   0 |   0 |   0 |  16 |    0 | BLOCK
+ISA_GATE_SUMMARY file=q16_gcc.asm funcs=4 pass=1 block=3 elapsed_ms=1.02
+CORNER_CASES_OK: INT32_MIN/MAX sat_mul, sat_mac, lerp_exact PASS
+ACCURACY_OK: N=65536 | max_abs_err=0.00000763 (<= 0.5 LSB = 0.00000763) | max_LSB_err=1
+FP64_FIR3 : median=0.312 ns/sample (rIQR=2.19% [PASS])
+Q16_SAT   : median=0.667 ns/sample (rIQR=3.62% [PASS]) | ratio= 0.47x (rIQR=2.72% [PASS])
+SINKS: q=6041929 f=42.5752

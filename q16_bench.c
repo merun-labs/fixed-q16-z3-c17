@@ -180,8 +180,9 @@ int main(void) {
     calc_stat(tf, 30, &mf, &rf);
     calc_stat(tq, 30, &mq, &rq);
     calc_stat(ratios, ROUNDS, &msp, &rsp);
-    printf("FP64_FIR3 : median=%5.3f ns/sample (rIQR=%4.2f%%)\n", mf, rf);
-    printf("Q16_SAT   : median=%5.3f ns/sample (rIQR=%4.2f%%) | ratio=%5.2fx (rIQR=%4.2f%%)\n", mq, rq, msp, rsp);
+    printf("FP64_FIR3 : median=%5.3f ns/sample (rIQR=%4.2f%% [%s])\n", mf, rf, rf <= 5.0 ? "PASS" : "NOISY");
+    printf("Q16_SAT   : median=%5.3f ns/sample (rIQR=%4.2f%% [%s]) | ratio=%5.2fx (rIQR=%4.2f%% [%s])\n",
+           mq, rq, rq <= 5.0 ? "PASS" : "NOISY", msp, rsp, rsp <= 5.0 ? "PASS" : "NOISY");
     printf("SINKS: q=%d f=%.4f\n", (int)sink_q, (double)sink_f);
     free(q_in); free(q_out); free(f_in); free(f_out);
     return 0;

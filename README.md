@@ -52,5 +52,5 @@ build_msvc.bat
 
 Code is released under the **MIT License** (`LICENSE`). Accompanying bilingual preprints (`EN` and `PT-BR`) in `paper/` and on Zenodo are licensed under **CC BY 4.0**.
 
-## v1.2.0 Dual-Silicon Update (ACM/IEEE/USENIX Standard)
-- **Dual-Silicon v1.1 Replication (Linux Intel Arrow Lake / GCC 15.2.0):** `fir3_q16_sat` certified `34 insns, 0 FP/DIV/CHK/EVEX (PASS)`; exact `0.53×` Class B/C ratio (`0.657 vs 0.350 ns/sample`, `rIQR 1.50%`), confirming Zen 2's `0.50×` ceiling.
+## v1.2.0 Dual-Silicon Update (ACM/USENIX AE Guidelines)
+- **Bare-Metal Linux v1.2 Verification ([`results/linux_arrow_lake_v12.txt`](results/linux_arrow_lake_v12.txt)):** `fir3_q16_sat` certified `34 insns, 0 FP/DIV/CHK/EVEX (PASS)`, `CORNER_CASES_OK`, and `0.47×` (`rIQR 2.72% [PASS]`), confirming the Zen 2 / Arrow Lake `~0.5×` Class-B/C scalar ceiling.
